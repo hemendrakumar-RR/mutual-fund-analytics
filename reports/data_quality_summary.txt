@@ -1,0 +1,93 @@
+MUTUAL FUND DATA QUALITY REPORT
+==================================================
+
+Dataset: 01_fund_master.csv
+Shape: (40, 15)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 02_nav_history.csv
+Shape: (46000, 3)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 03_aum_by_fund_house.csv
+Shape: (90, 5)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 04_monthly_sip_inflows.csv
+Shape: (48, 6)
+Duplicate rows: 0
+Total missing values: 12
+WARNING: Missing values detected.
+
+Dataset: 05_category_inflows.csv
+Shape: (144, 3)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 06_industry_folio_count.csv
+Shape: (21, 6)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 07_scheme_performance.csv
+Shape: (40, 19)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 08_investor_transactions.csv
+Shape: (32778, 13)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 09_portfolio_holdings.csv
+Shape: (322, 8)
+Duplicate rows: 0
+Total missing values: 0
+
+Dataset: 10_benchmark_indices.csv
+Shape: (8050, 3)
+Duplicate rows: 0
+Total missing values: 0
+
+Fund houses (fund_house):
+Aditya Birla Sun Life MF
+Axis Mutual Fund
+DSP Mutual Fund
+HDFC Mutual Fund
+ICICI Prudential MF
+Kotak Mahindra MF
+Mirae Asset MF
+Nippon India MF
+SBI Mutual Fund
+UTI Mutual Fund
+
+Categories (category):
+Debt
+Equity
+
+Sub-categories (sub_category):
+ELSS
+Flexi Cap
+Gilt
+Index
+Index/ETF
+Large & Mid Cap
+Large Cap
+Liquid
+Mid Cap
+Short Duration
+Small Cap
+Value
+
+Risk grades (risk_category):
+High
+Low
+Moderate
+Moderately High
+Very High
+
+Validation result: PASS - all fund master codes exist in NAV history.
+NAV codes absent from fund master: 0
