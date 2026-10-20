@@ -1,1 +1,13 @@
 /data/raw/08_investor_transactions.csv
+
+
+# Database
+bluestock_mf.db
+
+# Investor transaction data
+data/raw/08_investor_transactions.csv
+data/processed/08_investor_transactions_cleaned.csv
+
+# Python cache
+__pycache__/
+*.pyc
