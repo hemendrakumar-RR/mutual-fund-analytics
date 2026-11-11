@@ -11,3 +11,32 @@ data/processed/08_investor_transactions_cleaned.csv
 # Python cache
 __pycache__/
 *.pyc
+
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Private or large raw datasets
+data/raw/
+
